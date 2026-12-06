@@ -1,9 +1,10 @@
 ﻿# 💬 Sentiment Analysis NLP — Real-Time Review Classifier
 
-![Python](https://shields.io)
-![Scikit-Learn](https://shields.io)
-![Test Accuracy](https://shields.io)
-![Streamlit](https://shields.io)
+[![Live Demo](https://shields.io)](YOUR_LIVE_STREAMLIT_URL)
+[![Python](https://shields.io)](https://python.org)
+[![Test Accuracy](https://shields.io)](#-quantitative-evaluation-8020-stratified-holdout)
+
+👉 **[Click Here to Launch the Live Sentiment Analysis App](YOUR_LIVE_STREAMLIT_URL)**
 
 ## 📌 Overview
 **Sentiment Analysis NLP** is an end-to-end natural language processing pipeline trained on the **NLTK Movie Reviews Corpus** (`2,000` labeled reviews) using **TF-IDF vectorization** (`1–2` n-grams, `15,000` features) and **L2-regularized Logistic Regression**, served through an interactive **Streamlit** web interface.
@@ -23,13 +24,10 @@
 
 ## 🚀 Quickstart
 
-```bash
-# 1. Install dependencies
+``bash
 pip install -r requirements.txt
-
-# 2. Train & serialize sentiment model
 python train.py
-
-# 3. Launch interactive Streamlit UI
 streamlit run app.py
-```
+``
+
+🔗 **Live App URL:** YOUR_LIVE_STREAMLIT_URL
