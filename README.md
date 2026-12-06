@@ -30,4 +30,5 @@ python train.py
 streamlit run app.py
 ``
 
-🔗 **Live App URL:** YOUR_LIVE_STREAMLIT_URL
+🔗 **Live App URL:** [****
+](https://sentiment-analysis-nlp-eunzpzfapcrtssxmzkayjx.streamlit.app/)
